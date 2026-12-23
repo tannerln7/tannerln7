@@ -68,9 +68,9 @@ The system handles:
 - **Parallel parsing, validation and normalization**
 - **Canonical columnar datasets** for reproducible downstream analysis
 
-### `100+ GB` → canonical Parquet datasets
+### `10+ TB` → canonical Parquet datasets
 
-A recent pipeline run processed **more than 100 GB of raw recorded market data** into validated, normalized and organized Parquet datasets ready for:
+A recent pipeline run processed **more than 10 TB of raw recorded market data** into validated, normalized and organized Parquet datasets ready for:
 
 `market replay` · `backtesting` · `feature generation` · `quantitative research` · `ML`
 
@@ -115,7 +115,8 @@ At the center is a **96-core / 192-thread AMD EPYC 9654** virtualization server 
 Because a rackmount server would have been far too reasonable, the EEB platform is crammed into a **Lian Li O11D EVO XL** with:
 
 - **AMD EPYC 9654** · 96C / 192T
-- **Enterprise NVMe** storage
+- **256 GiB RAM**
+- **22 TiB Enterprise NVMe** storage
 - **ZFS** storage architecture
 - **Custom water cooling**
 - EK hardware, ZMT tubing and quick disconnects
